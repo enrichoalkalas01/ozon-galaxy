@@ -8,14 +8,14 @@ deployPipelineVaultEso(
 
     registryUrl: '192.168.20.21',
     registryCredentialsId: 'harbor-credentials',
-    imageName: 'ozon-galaxy-dev',
+    imageName: 'ozon-galaxy',
     imageFolder: 'other',
 
     namespace: 'portofolio',
     helmValuesFile: 'values/values.dev.yml',
     servicePort: '31171',
 
-    vaultRuntimePath: 'ozon-galaxy-dev',
+    vaultRuntimePath: 'ozon-galaxy',
     vaultRuntimeStoreName: 'vault-backend',
     vaultRuntimeRefreshInterval: '1m',
 )
